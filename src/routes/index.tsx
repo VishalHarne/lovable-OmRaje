@@ -20,6 +20,7 @@ import {
   ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
+  CarFront,
   HeartHandshake,
   LoaderCircle,
   Menu,
@@ -66,7 +67,7 @@ type Language = Lang;
 
 const content = {
   en: {
-    nav: ["About", "Public work", "Careers", "Events", "Grievances", "Connect"],
+    nav: ["About", "Public work", "Careers", "Events", "Grievances", "E-Vehicle Scheme", "Connect"],
     heroTitle: "Many Problems, One Solution — Your OmRaje!",
     explore: "Explore the work",
     contact: "Get in touch",
@@ -101,6 +102,16 @@ const content = {
     initiativeTitle: "Dreams Empowered, Futures Guided.",
     initiativeBody:
       "Registration for a proposed employment fair for job seekers and employers in Dharashiv. Dates and participation details will be shared once officially confirmed.",
+    schemeEyebrow: "New notice · Financial year 2025–26",
+    schemeTitle: "A free mobile shop on an e-vehicle.",
+    schemeBody:
+      "Approved under a Government Resolution dated 10 June 2019, this scheme provides persons with disabilities a free mobile shop on an eco-friendly vehicle powered by green energy, supporting self-reliance.",
+    schemeVehicle: "Mobile shop on an e-vehicle",
+    schemeVehicleDetail: "A free, eco-friendly shop-on-wheels to support self-reliance.",
+    schemeWindowLabel: "Online application registration",
+    schemeWindow: "3 Dec 2026, 10:00 AM – 21 Dec 2026, 5:00 PM",
+    schemeLink: "Apply online on the official portal",
+    schemeNote: "Online registration is open only during the dates above.",
     register: "Register your interest",
     formTitle: "Take your next step",
     formSubtitle: "For candidates and employers",
@@ -164,7 +175,7 @@ const content = {
     top: "Back to top",
   },
   hi: {
-    nav: ["परिचय", "जनकार्य", "रोज़गार", "कार्यक्रम", "शिकायतें", "कनेक्ट"],
+    nav: ["परिचय", "जनकार्य", "रोज़गार", "कार्यक्रम", "शिकायतें", "ई-वाहन योजना", "कनेक्ट"],
     heroTitle: "समस्याएँ अनेक, समाधान एक… आपका अपना ओमराजे!",
     explore: "कार्य देखें",
     contact: "संपर्क करें",
@@ -199,6 +210,16 @@ const content = {
     initiativeTitle: "सपनों को अवसर, भविष्य की दिशा।",
     initiativeBody:
       "धाराशिव में नौकरी चाहने वालों और नियोक्ताओं के लिए प्रस्तावित रोज़गार मेले का पंजीकरण। तारीख़ और भागीदारी की जानकारी आधिकारिक पुष्टि के बाद साझा की जाएगी।",
+    schemeEyebrow: "नई सूचना · वित्तीय वर्ष 2025–26",
+    schemeTitle: "ई-वाहन पर मुफ़्त मोबाइल दुकान।",
+    schemeBody:
+      "दिव्यांगजनों को आत्मनिर्भर बनाने के लिए हरित ऊर्जा से चलने वाले पर्यावरण-अनुकूल वाहन पर मोबाइल दुकान निःशुल्क उपलब्ध कराने की योजना को 10 जून 2019 के सरकारी निर्णय से मंज़ूरी मिली।",
+    schemeVehicle: "ई-वाहन पर मोबाइल दुकान",
+    schemeVehicleDetail: "आत्मनिर्भरता के लिए पर्यावरण-अनुकूल चलती-फिरती दुकान।",
+    schemeWindowLabel: "ऑनलाइन आवेदन पंजीकरण",
+    schemeWindow: "3 दिसंबर 2026, सुबह 10 बजे – 21 दिसंबर 2026, शाम 5 बजे",
+    schemeLink: "आधिकारिक पोर्टल पर ऑनलाइन आवेदन करें",
+    schemeNote: "ऑनलाइन पंजीकरण केवल ऊपर दी गई अवधि में खुला है।",
     register: "अपनी रुचि दर्ज करें",
     formTitle: "अपना अगला कदम बढ़ाएँ",
     formSubtitle: "उम्मीदवारों और नियोक्ताओं के लिए",
@@ -262,7 +283,7 @@ const content = {
     top: "ऊपर जाएँ",
   },
   mr: {
-    nav: ["परिचय", "जनसेवा", "रोजगार", "कार्यक्रम", "तक्रारी", "कनेक्ट"],
+    nav: ["परिचय", "जनसेवा", "रोजगार", "कार्यक्रम", "तक्रारी", "ई-वाहन योजना", "कनेक्ट"],
     heroTitle: "अडचणी अनेक, उपाय एक… तुमचा ओमराजे!",
     explore: "कार्य जाणून घ्या",
     contact: "संपर्क साधा",
@@ -297,6 +318,16 @@ const content = {
     initiativeTitle: "स्वप्नांना संधी, भविष्याची दिशा.",
     initiativeBody:
       "धाराशिवमधील नोकरी शोधणारे उमेदवार आणि नियोक्त्यांसाठी प्रस्तावित रोजगार मेळावा नोंदणी. अधिकृत खात्री झाल्यानंतर तारीख व सहभागाची माहिती जाहीर केली जाईल.",
+    schemeEyebrow: "नवीन सूचना · आर्थिक वर्ष २०२५–२६",
+    schemeTitle: "ई-वाहनावरील मोफत फिरते दुकान.",
+    schemeBody:
+      "दिव्यांग व्यक्तींना स्वावलंबी होण्यासाठी हरित ऊर्जेवर चालणाऱ्या पर्यावरणस्नेही वाहनावरील (मोबाईल शॉप ऑन ई-व्हेईकल) दुकान मोफत उपलब्ध करून देण्याच्या योजनेस १० जून २०१९ च्या शासन निर्णयानुसार मान्यता देण्यात आली.",
+    schemeVehicle: "ई-वाहनावरील मोबाईल शॉप",
+    schemeVehicleDetail: "स्वावलंबनासाठी पर्यावरणस्नेही फिरते दुकान मोफत उपलब्ध.",
+    schemeWindowLabel: "ऑनलाइन अर्ज नोंदणी",
+    schemeWindow: "३ डिसेंबर २०२६, सकाळी १० ते २१ डिसेंबर २०२६, सायंकाळी ५",
+    schemeLink: "अधिकृत पोर्टलवर ऑनलाइन अर्ज करा",
+    schemeNote: "ऑनलाइन नोंदणी केवळ वर दिलेल्या कालावधीत सुरू आहे.",
     register: "आपली आवड नोंदवा",
     formTitle: "पुढचे पाऊल उचला",
     formSubtitle: "उमेदवार आणि नियोक्त्यांसाठी",
@@ -361,7 +392,7 @@ const content = {
   },
 } as const;
 
-const navigationIds = ["about", "work", "careers", "events", "contact", "social"];
+const navigationIds = ["about", "work", "careers", "events", "contact", "scheme", "social"];
 const showCalendarSection = false;
 const showPrinciples = false;
 const showFocusAreas = false;
@@ -608,6 +639,20 @@ export function HomePage() {
                 </a>
               );
             }
+            if (sectionId === "scheme") {
+              return (
+                <a
+                  key={sectionId}
+                  className="scheme-nav-link"
+                  href="https://evehiclescheme.mshfdc.co.in/home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={closeMenu}
+                >
+                  {item}
+                </a>
+              );
+            }
             return (
               <a key={sectionId} href={`#${sectionId}`} onClick={closeMenu}>
                 {item}
@@ -723,6 +768,36 @@ export function HomePage() {
       <section className="work-section content-section" id="work">
         <div className="work-heading"><h2>{t.workTitle}</h2><p>{t.workBody}</p></div>
         <PostShowcase language={language} />
+      </section>
+
+      <section className="scheme-section content-section" aria-labelledby="scheme-title">
+        <div className="scheme-panel">
+          <div className="scheme-copy">
+            <p className="scheme-eyebrow"><Sparkles aria-hidden="true" />{t.schemeEyebrow}</p>
+            <h2 id="scheme-title">{t.schemeTitle}</h2>
+            <p className="scheme-description">{t.schemeBody}</p>
+            <a
+              className="scheme-cta"
+              href="https://evehiclescheme.mshfdc.co.in/home"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.schemeLink}<ArrowUpRight aria-hidden="true" />
+            </a>
+            <p className="scheme-note">{t.schemeNote}</p>
+          </div>
+          <div className="scheme-highlights">
+            <article className="scheme-highlight">
+              <span className="scheme-highlight-icon"><CarFront aria-hidden="true" /></span>
+              <h3>{t.schemeVehicle}</h3>
+              <p>{t.schemeVehicleDetail}</p>
+              <div className="scheme-application-window">
+                <span>{t.schemeWindowLabel}</span>
+                <strong>{t.schemeWindow}</strong>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section className="gallery-section" aria-labelledby="gallery-title">

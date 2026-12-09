@@ -111,6 +111,49 @@ describe("Home navigation", () => {
     }
   });
 
+  it("shows the Divyang scheme information and official portal link in all three languages", () => {
+    render(<HomePage />);
+    const versions = [
+      {
+        language: null,
+        eyebrow: "नवीन सूचना · आर्थिक वर्ष २०२५–२६",
+        title: "ई-वाहनावरील मोफत फिरते दुकान.",
+        vehicle: "ई-वाहनावरील मोबाईल शॉप",
+        applicationWindow: "३ डिसेंबर २०२६, सकाळी १० ते २१ डिसेंबर २०२६, सायंकाळी ५",
+        link: "अधिकृत पोर्टलवर ऑनलाइन अर्ज करा",
+      },
+      {
+        language: "हिंदी",
+        eyebrow: "नई सूचना · वित्तीय वर्ष 2025–26",
+        title: "ई-वाहन पर मुफ़्त मोबाइल दुकान।",
+        vehicle: "ई-वाहन पर मोबाइल दुकान",
+        applicationWindow: "3 दिसंबर 2026, सुबह 10 बजे – 21 दिसंबर 2026, शाम 5 बजे",
+        link: "आधिकारिक पोर्टल पर ऑनलाइन आवेदन करें",
+      },
+      {
+        language: "English",
+        eyebrow: "New notice · Financial year 2025–26",
+        title: "A free mobile shop on an e-vehicle.",
+        vehicle: "Mobile shop on an e-vehicle",
+        applicationWindow: "3 Dec 2026, 10:00 AM – 21 Dec 2026, 5:00 PM",
+        link: "Apply online on the official portal",
+      },
+    ];
+
+    for (const version of versions) {
+      if (version.language) fireEvent.click(screen.getByRole("button", { name: version.language }));
+      expect(screen.getByText(version.eyebrow)).toBeInTheDocument();
+      expect(screen.getByRole("heading", { name: version.title })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { name: version.vehicle })).toBeInTheDocument();
+      expect(screen.getByText(version.applicationWindow)).toBeInTheDocument();
+      expect(screen.queryByText(/business support|व्यवसायासाठी सहाय्य|व्यवसाय सहायता/i)).not.toBeInTheDocument();
+      const link = screen.getByRole("link", { name: version.link });
+      expect(link).toHaveAttribute("href", "https://evehiclescheme.mshfdc.co.in/home");
+      expect(link).toHaveAttribute("target", "_blank");
+      expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    }
+  });
+
   it("shows the field-wall text as one paragraph in each language", () => {
     const { container } = render(<HomePage />);
     const versions = [
@@ -275,7 +318,8 @@ describe("Home navigation", () => {
     fireEvent.click(screen.getByRole("button", { name: "English" }));
     const links = within(navigation).getAllByRole("link").map((link) => link.textContent);
     expect(links.indexOf("Grievances")).toBe(links.indexOf("Careers") + 1);
-    expect(links.indexOf("Connect")).toBe(links.indexOf("Grievances") + 1);
+    expect(links.indexOf("E-Vehicle Scheme")).toBe(links.indexOf("Grievances") + 1);
+    expect(links.indexOf("Connect")).toBe(links.indexOf("E-Vehicle Scheme") + 1);
     const grievances = within(navigation).getByRole("link", { name: "Grievances" });
     expect(grievances).toHaveAttribute("href", "#contact");
 
@@ -284,6 +328,24 @@ describe("Home navigation", () => {
     expect(menuButton).toHaveAttribute("aria-expanded", "true");
     fireEvent.click(grievances);
     expect(menuButton).toHaveAttribute("aria-expanded", "false");
+  });
+
+  it("links the E-Vehicle Scheme navigation option to the official portal in all languages", () => {
+    render(<HomePage />);
+    const navigation = screen.getByRole("navigation", { name: "मुख्य नेव्हिगेशन" });
+    const versions = [
+      { language: null, label: "ई-वाहन योजना" },
+      { language: "हिंदी", label: "ई-वाहन योजना" },
+      { language: "English", label: "E-Vehicle Scheme" },
+    ];
+
+    for (const version of versions) {
+      if (version.language) fireEvent.click(screen.getByRole("button", { name: version.language }));
+      const link = within(navigation).getByRole("link", { name: version.label });
+      expect(link).toHaveAttribute("href", "https://evehiclescheme.mshfdc.co.in/home");
+      expect(link).toHaveAttribute("target", "_blank");
+      expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    }
   });
 
   it("links Connect to the social section in each language", () => {
