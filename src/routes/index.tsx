@@ -67,7 +67,7 @@ type Language = Lang;
 
 const content = {
   en: {
-    nav: ["About", "Public work", "Careers", "Events", "Grievances", "E-Vehicle Scheme", "Connect"],
+    nav: ["About", "Public work", "Careers", "Events", "Grievances", "For Divyang: E-Vehicle Scheme", "Connect"],
     heroTitle: "Many Problems, One Solution — Your OmRaje!",
     explore: "Explore the work",
     contact: "Get in touch",
@@ -175,7 +175,7 @@ const content = {
     top: "Back to top",
   },
   hi: {
-    nav: ["परिचय", "जनकार्य", "रोज़गार", "कार्यक्रम", "शिकायतें", "ई-वाहन योजना", "कनेक्ट"],
+    nav: ["परिचय", "जनकार्य", "रोज़गार", "कार्यक्रम", "शिकायतें", "दिव्यांगों के लिए ई-वाहन योजना", "कनेक्ट"],
     heroTitle: "समस्याएँ अनेक, समाधान एक… आपका अपना ओमराजे!",
     explore: "कार्य देखें",
     contact: "संपर्क करें",
@@ -283,7 +283,7 @@ const content = {
     top: "ऊपर जाएँ",
   },
   mr: {
-    nav: ["परिचय", "जनसेवा", "रोजगार", "कार्यक्रम", "तक्रारी", "ई-वाहन योजना", "कनेक्ट"],
+    nav: ["परिचय", "जनसेवा", "रोजगार", "कार्यक्रम", "तक्रारी", "दिव्यांगांकरिता ई-वाहन योजना", "कनेक्ट"],
     heroTitle: "अडचणी अनेक, उपाय एक… तुमचा ओमराजे!",
     explore: "कार्य जाणून घ्या",
     contact: "संपर्क साधा",

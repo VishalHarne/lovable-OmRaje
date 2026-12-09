@@ -318,8 +318,8 @@ describe("Home navigation", () => {
     fireEvent.click(screen.getByRole("button", { name: "English" }));
     const links = within(navigation).getAllByRole("link").map((link) => link.textContent);
     expect(links.indexOf("Grievances")).toBe(links.indexOf("Careers") + 1);
-    expect(links.indexOf("E-Vehicle Scheme")).toBe(links.indexOf("Grievances") + 1);
-    expect(links.indexOf("Connect")).toBe(links.indexOf("E-Vehicle Scheme") + 1);
+    expect(links.indexOf("For Divyang: E-Vehicle Scheme")).toBe(links.indexOf("Grievances") + 1);
+    expect(links.indexOf("Connect")).toBe(links.indexOf("For Divyang: E-Vehicle Scheme") + 1);
     const grievances = within(navigation).getByRole("link", { name: "Grievances" });
     expect(grievances).toHaveAttribute("href", "#contact");
 
@@ -330,13 +330,13 @@ describe("Home navigation", () => {
     expect(menuButton).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("links the E-Vehicle Scheme navigation option to the official portal in all languages", () => {
+  it("links the Divyang E-Vehicle Scheme navigation option to the official portal in all languages", () => {
     render(<HomePage />);
     const navigation = screen.getByRole("navigation", { name: "मुख्य नेव्हिगेशन" });
     const versions = [
-      { language: null, label: "ई-वाहन योजना" },
-      { language: "हिंदी", label: "ई-वाहन योजना" },
-      { language: "English", label: "E-Vehicle Scheme" },
+      { language: null, label: "दिव्यांगांकरिता ई-वाहन योजना" },
+      { language: "हिंदी", label: "दिव्यांगों के लिए ई-वाहन योजना" },
+      { language: "English", label: "For Divyang: E-Vehicle Scheme" },
     ];
 
     for (const version of versions) {
